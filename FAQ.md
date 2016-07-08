@@ -16,10 +16,6 @@ Crash: [Submit an issue](https://github.com/shadowsocks/shadowsocks-android/issu
 * You can swipe to remove profiles and long press to reorder them;
 * Use Tasker integration to create a desktop widget.
 
-### What's the recommended QR code scanner? 
-
-https://play.google.com/store/apps/details?id=tw.com.quickmark
-
 ### Why is NAT mode deprecated?
 
 1. Requiring ROOT permission;
