@@ -27,6 +27,10 @@ Scan it with a third-party scanner like [QuickMark Barcode Scanner](https://play
 2. No IPv6 support;
 3. No UDP relay support.
 
+### How to remove the exclamation mark when using VPN mode?
+
+The exclamation mark in the Wi-Fi/cellular icon appears because the system fails to connect to portal server (defaults to `clients3.google.com`) without VPN connection. To remove it, follow the instructions in [this article](https://www.noisyfox.cn/45.html). (in Simplified Chinese)
+
 ### Why are MIUI, EMUI and other AOSPs in China not officially supported?
 
 1. Broken VPNService implementation, especially for IPv6;
