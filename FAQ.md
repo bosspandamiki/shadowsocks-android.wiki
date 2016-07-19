@@ -36,6 +36,8 @@ The exclamation mark in the Wi-Fi/cellular icon appears because the system fails
 1. Broken VPNService implementation, especially for IPv6;
 2. Aggressive (or called broken) background service killing policy.
 
+Fixes for MIUI: [#772](https://github.com/shadowsocks/shadowsocks-android/issues/772)
+
 ### How to pause Shadowsocks service?
 
 * For Android N+: Use quick switch tile in Quick Settings;
