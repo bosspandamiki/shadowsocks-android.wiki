@@ -40,7 +40,7 @@ Fixes for MIUI: [#772](https://github.com/shadowsocks/shadowsocks-android/issues
 
 ### How to pause Shadowsocks service?
 
-* For Android N+: Use quick switch tile in Quick Settings;
+* For Android 7.0+: Use quick switch tile in Quick Settings;
 * Use Tasker integration;
 * Add a profile with per-app proxy enabled for Shadowsocks only, bypass mode off.
 
