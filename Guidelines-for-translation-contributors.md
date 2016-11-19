@@ -5,7 +5,7 @@ To add a translation or modify an existing translation for shadowsocks-android, 
 Case 1: There are files named `values-zh-rCN/strings.xml`, `values-zh-rHK/strings.xml`, `values-zh-rTW/strings.xml` which stands for China, Hong Kong, and Taiwan respectively. Pick the most appropriate one.  
 Case 2: There are folders named `values-ja` and `values-ja-rJP` but there isn't a file named `values-ja-rJP/strings.xml`. So you should use `values-ja` instead of `values-ja-rJP`.
 3. Add or change `src/main/res/values-[code]/strings.xml` and `src/main/res/values-[code]-v21/strings.xml` following the template of other languages.
-4. Create a pull request if you know how to use git/GitHub or somehow upload these two files to us if not.
+4. Create a pull request if you know how to use git/GitHub (use English for commit message please) or somehow upload these two files to us if not.
 
 If you want to test out your translation (see [`README.md`](https://github.com/shadowsocks/shadowsocks-android/blob/master/README.md) for compile instructions), it's likely that your translation will be removed by lint to shrink apk size. To add your language to the excluded list, you need to tweak [this line in `build.sbt`](https://github.com/shadowsocks/shadowsocks-android/blob/f70e905/build.sbt#L30) as well. For example:
 
