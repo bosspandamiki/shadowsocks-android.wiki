@@ -10,8 +10,8 @@ Case 2: There are folders named `values-ja` and `values-ja-rJP` but there isn't 
 If you want to test out your translation (see [`README.md`](https://github.com/shadowsocks/shadowsocks-android/blob/master/README.md) for compile instructions), it's likely that your translation will be removed by lint to shrink apk size. To add your language to the excluded list, you need to tweak [this line in `build.sbt`](https://github.com/shadowsocks/shadowsocks-android/blob/f70e905/build.sbt#L30) as well. For example:
 
 ```
--resConfigs := Seq("jp", "ru", "zh-rCN", "zh-rTW")
-+resConfigs := Seq("ca", "jp", "ru", "zh-rCN", "zh-rTW")
+-resConfigs := Seq("ja", "ru", "zh-rCN", "zh-rTW")
++resConfigs := Seq("ca", "ja", "ru", "zh-rCN", "zh-rTW")
 ```
 
 It would be appreciated if you keep them in alphabetical order. :stuck_out_tongue: 
