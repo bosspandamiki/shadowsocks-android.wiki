@@ -18,7 +18,7 @@ It would be appreciated if you keep them in alphabetical order. :stuck_out_tongu
 
 # Recent changes for strings.xml
 
-shadowsocks-android adds features and therefore strings from time to time. You can come back and check changes here or at git log for [values](https://github.com/shadowsocks/shadowsocks-android/commits/master/src/main/res/values/strings.xml) and [values-v21](https://github.com/shadowsocks/shadowsocks-android/commits/master/src/main/res/values-v21/strings.xml).
+shadowsocks-android adds features and therefore strings from time to time. You can come back and check changes here or at git log for [values](https://github.com/shadowsocks/shadowsocks-android/commits/master/src/main/res/values/strings.xml) and [values-v21](https://github.com/shadowsocks/shadowsocks-android/commits/master/src/main/res/values-v21/strings.xml). Trivial changes like removing some entries is done by the project maintainer.
 
 * TBD ([#1027](https://github.com/shadowsocks/shadowsocks-android/pull/1027)): Add `profile_invalid_input`, `yes`, `no`, `profile_empty`, `edit`, `profile_config`, `unsaved_changes_prompt`, `apply`, `delete`, `delete_confirm_prompt`, `share_qr_nfc`, `connecting`, `vpn_connected`, `nat_connected`, `not_connected`.
 * [20161202](https://github.com/shadowsocks/shadowsocks-android/commit/d197ec2fc5549a3ff4be64f8be00b7ca1506fccb): Add `remote_dns`.
