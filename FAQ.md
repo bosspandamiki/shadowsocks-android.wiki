@@ -11,9 +11,7 @@ Crash: [Submit an issue](https://github.com/shadowsocks/shadowsocks-android/issu
 
 ### UI tips
 
-* Remove the default profile to remove ads;
 * Tap the number to enter the port you wish to use; (if the keyboard doesn't pop up automatically for some reason)
-* You can swipe to remove profiles and long press to reorder them;
 * Use Tasker integration to create a desktop widget.
 
 ### How to add QR code from local gallery?
